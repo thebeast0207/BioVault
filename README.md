@@ -172,10 +172,10 @@ Majority Vote    :  T  A  A  C  T  C   ✔ 100% Recovered (CRC32 Verified)
 
 ## 🎓 Academic Context
 
-* **Author:** Aniket Singh (`USN: 25BTRIS009`)
+* **Author:** Aniket Singh 
 * **Program:** B.Tech in Computer Science and Engineering (Cyber Security)
 * **Institution:** School of Computer Science and Engineering, Faculty of Engineering and Technology, **JAIN (Deemed-to-be University)**, Bengaluru, India
-* **Course:** *Biology for Engineers — Unit I: Biomolecules as Engineering Materials* (`CLO 1` & `CLO 6`)
+* **Course:** *Biology for Engineers 
 
 ---
 
